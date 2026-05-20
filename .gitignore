@@ -1,0 +1,26 @@
+# Your real data — never commit it (only the .example templates are tracked)
+profile/profile.md
+profile/profile-short.md
+profile/cv_base*.json
+profile/preferences.md
+config/scoring-criteria.md
+config/sources.md
+config/portals.yml
+data/
+jobs/
+company-notes/
+reports/
+.env
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Generated documents
+*.docx
+*.pdf
+
+# OS
+.DS_Store
