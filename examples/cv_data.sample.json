@@ -1,0 +1,45 @@
+{
+  "lang": "en",
+  "name": "Jane Doe",
+  "contact": [
+    "+33 6 00 00 00 00",
+    "jane.doe@example.com",
+    "linkedin.com/in/jane-doe",
+    "Paris, France"
+  ],
+  "experiences": [
+    {
+      "title": "Strategy Consultant",
+      "company": "Example Consulting",
+      "location": "Paris, France",
+      "dates": "March 2026 – Present",
+      "bullets": [
+        "Delivered strategy engagements for three industrial clients, from scoping to C-level recommendation",
+        "Built financial models and market analyses that informed a EUR 20M investment decision",
+        "Led a 4-person workstream on an operating-model redesign"
+      ]
+    },
+    {
+      "title": "Consulting Intern",
+      "company": "Example Advisory",
+      "location": "Paris, France",
+      "dates": "2025",
+      "bullets": [
+        "Ran competitive benchmarking across 15 companies for a go-to-market study",
+        "Automated a reporting workflow, saving the team ~6 hours per week"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "MSc in Management (2021 – 2025)",
+      "school": "Example Business School, France",
+      "details": ["Major in Strategy & Finance", "Exchange semester abroad"]
+    }
+  ],
+  "skills": [
+    {"label": "Hard skills", "content": "Financial modeling · Market analysis · Python · Excel · PowerPoint"},
+    {"label": "Languages", "content": "French (native) · English (fluent)"}
+  ],
+  "activities": ["Marathon running", "Chess club"]
+}

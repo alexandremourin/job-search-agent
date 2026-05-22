@@ -1,0 +1,19 @@
+{
+  "sender": {
+    "name": "Jane Doe",
+    "details": ["+33 6 00 00 00 00", "jane.doe@example.com", "Paris"]
+  },
+  "recipient": {
+    "name": "Recruiting Team",
+    "details": ["Example Consulting", "Paris"]
+  },
+  "date": "17 April 2026",
+  "subject": "Application — Junior Strategy Consultant",
+  "body": [
+    "Opening paragraph: why this role catches your attention.",
+    "Why this industry / this kind of work suits you, with one concrete proof point.",
+    "Why this company specifically — reference one real, recent, citable fact.",
+    "Why you: the differentiator that makes you a strong fit, grounded in your CV.",
+    "Closing line and polite sign-off."
+  ]
+}
